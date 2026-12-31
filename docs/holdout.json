@@ -1,0 +1,536 @@
+{
+  "rules": {
+    "metrics": {
+      "name": {
+        "absent": 8,
+        "false_fills": 0,
+        "present": 92,
+        "correct": 27,
+        "accuracy": 0.2935
+      },
+      "company": {
+        "absent": 12,
+        "false_fills": 0,
+        "present": 88,
+        "correct": 62,
+        "accuracy": 0.7045
+      },
+      "email": {
+        "absent": 10,
+        "false_fills": 0,
+        "present": 90,
+        "correct": 90,
+        "accuracy": 1.0
+      },
+      "phone": {
+        "absent": 13,
+        "false_fills": 0,
+        "present": 87,
+        "correct": 87,
+        "accuracy": 1.0
+      }
+    },
+    "skills": {
+      "tp": 300,
+      "fp": 0,
+      "fn": 0,
+      "micro_f1": 1.0
+    },
+    "misses": [
+      [
+        1,
+        0,
+        "name"
+      ],
+      [
+        1,
+        0,
+        "company"
+      ],
+      [
+        2,
+        0,
+        "name"
+      ],
+      [
+        2,
+        0,
+        "company"
+      ],
+      [
+        3,
+        0,
+        "name"
+      ],
+      [
+        3,
+        0,
+        "company"
+      ],
+      [
+        4,
+        0,
+        "name"
+      ],
+      [
+        4,
+        0,
+        "company"
+      ],
+      [
+        5,
+        0,
+        "name"
+      ],
+      [
+        5,
+        0,
+        "company"
+      ],
+      [
+        6,
+        0,
+        "name"
+      ],
+      [
+        6,
+        0,
+        "company"
+      ],
+      [
+        7,
+        0,
+        "name"
+      ],
+      [
+        7,
+        0,
+        "company"
+      ],
+      [
+        8,
+        0,
+        "name"
+      ],
+      [
+        8,
+        0,
+        "company"
+      ],
+      [
+        9,
+        0,
+        "name"
+      ],
+      [
+        10,
+        1,
+        "name"
+      ],
+      [
+        11,
+        1,
+        "name"
+      ],
+      [
+        12,
+        1,
+        "name"
+      ],
+      [
+        14,
+        1,
+        "name"
+      ],
+      [
+        15,
+        1,
+        "name"
+      ],
+      [
+        16,
+        1,
+        "name"
+      ],
+      [
+        17,
+        1,
+        "name"
+      ],
+      [
+        18,
+        1,
+        "name"
+      ],
+      [
+        19,
+        1,
+        "name"
+      ],
+      [
+        40,
+        4,
+        "name"
+      ],
+      [
+        40,
+        4,
+        "company"
+      ],
+      [
+        41,
+        4,
+        "name"
+      ],
+      [
+        41,
+        4,
+        "company"
+      ],
+      [
+        42,
+        4,
+        "name"
+      ],
+      [
+        42,
+        4,
+        "company"
+      ],
+      [
+        43,
+        4,
+        "name"
+      ],
+      [
+        43,
+        4,
+        "company"
+      ],
+      [
+        44,
+        4,
+        "name"
+      ],
+      [
+        44,
+        4,
+        "company"
+      ],
+      [
+        45,
+        4,
+        "name"
+      ],
+      [
+        46,
+        4,
+        "name"
+      ],
+      [
+        46,
+        4,
+        "company"
+      ],
+      [
+        47,
+        4,
+        "name"
+      ],
+      [
+        47,
+        4,
+        "company"
+      ],
+      [
+        48,
+        4,
+        "name"
+      ],
+      [
+        48,
+        4,
+        "company"
+      ],
+      [
+        49,
+        4,
+        "name"
+      ],
+      [
+        49,
+        4,
+        "company"
+      ],
+      [
+        50,
+        5,
+        "name"
+      ],
+      [
+        51,
+        5,
+        "name"
+      ],
+      [
+        53,
+        5,
+        "name"
+      ],
+      [
+        54,
+        5,
+        "name"
+      ],
+      [
+        55,
+        5,
+        "name"
+      ],
+      [
+        56,
+        5,
+        "name"
+      ],
+      [
+        57,
+        5,
+        "name"
+      ],
+      [
+        58,
+        5,
+        "name"
+      ],
+      [
+        59,
+        5,
+        "name"
+      ],
+      [
+        60,
+        6,
+        "name"
+      ],
+      [
+        61,
+        6,
+        "name"
+      ],
+      [
+        62,
+        6,
+        "name"
+      ],
+      [
+        63,
+        6,
+        "name"
+      ],
+      [
+        64,
+        6,
+        "name"
+      ],
+      [
+        66,
+        6,
+        "name"
+      ],
+      [
+        67,
+        6,
+        "name"
+      ],
+      [
+        68,
+        6,
+        "name"
+      ],
+      [
+        69,
+        6,
+        "name"
+      ],
+      [
+        80,
+        8,
+        "name"
+      ],
+      [
+        80,
+        8,
+        "company"
+      ],
+      [
+        81,
+        8,
+        "name"
+      ],
+      [
+        82,
+        8,
+        "name"
+      ],
+      [
+        82,
+        8,
+        "company"
+      ],
+      [
+        83,
+        8,
+        "name"
+      ],
+      [
+        83,
+        8,
+        "company"
+      ],
+      [
+        84,
+        8,
+        "name"
+      ],
+      [
+        84,
+        8,
+        "company"
+      ],
+      [
+        85,
+        8,
+        "name"
+      ],
+      [
+        85,
+        8,
+        "company"
+      ],
+      [
+        86,
+        8,
+        "name"
+      ],
+      [
+        86,
+        8,
+        "company"
+      ],
+      [
+        87,
+        8,
+        "name"
+      ],
+      [
+        87,
+        8,
+        "company"
+      ],
+      [
+        88,
+        8,
+        "name"
+      ],
+      [
+        88,
+        8,
+        "company"
+      ],
+      [
+        89,
+        8,
+        "name"
+      ],
+      [
+        89,
+        8,
+        "company"
+      ],
+      [
+        90,
+        9,
+        "name"
+      ],
+      [
+        92,
+        9,
+        "name"
+      ],
+      [
+        93,
+        9,
+        "name"
+      ],
+      [
+        94,
+        9,
+        "name"
+      ],
+      [
+        95,
+        9,
+        "name"
+      ],
+      [
+        96,
+        9,
+        "name"
+      ],
+      [
+        97,
+        9,
+        "name"
+      ],
+      [
+        98,
+        9,
+        "name"
+      ],
+      [
+        99,
+        9,
+        "name"
+      ]
+    ]
+  },
+  "hybrid": {
+    "metrics": {
+      "name": {
+        "absent": 8,
+        "false_fills": 0,
+        "present": 92,
+        "correct": 92,
+        "accuracy": 1.0
+      },
+      "company": {
+        "absent": 12,
+        "false_fills": 0,
+        "present": 88,
+        "correct": 88,
+        "accuracy": 1.0
+      },
+      "email": {
+        "absent": 10,
+        "false_fills": 0,
+        "present": 90,
+        "correct": 90,
+        "accuracy": 1.0
+      },
+      "phone": {
+        "absent": 13,
+        "false_fills": 0,
+        "present": 87,
+        "correct": 87,
+        "accuracy": 1.0
+      }
+    },
+    "skills": {
+      "tp": 300,
+      "fp": 0,
+      "fn": 0,
+      "micro_f1": 1.0
+    },
+    "misses": []
+  }
+}

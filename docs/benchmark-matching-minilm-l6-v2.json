@@ -1,0 +1,27 @@
+{
+  "profiles": 10000,
+  "embedder": "minilm-l6-v2",
+  "runs": 4,
+  "cold_first_run_s": 3.337,
+  "warm_runs_s": [
+    1.658,
+    1.452,
+    1.467
+  ],
+  "warm_median_s": 1.467,
+  "warm_max_s": 1.658,
+  "reproducible_top20": true,
+  "target_s": 5.0,
+  "met_target": true,
+  "top_score": 90.02,
+  "evaluated": 10000,
+  "dataset_load_s": 276.0,
+  "concurrency": "single request (no concurrent load)",
+  "hardware": {
+    "cpu": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.16",
+    "cores": 12
+  },
+  "date": "2026-12-31"
+}

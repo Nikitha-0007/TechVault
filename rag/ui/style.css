@@ -1,0 +1,321 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f3f6f9;
+  color: #122b40;
+  font:
+    15px/1.5 "Segoe UI",
+    sans-serif;
+}
+header {
+  background: #102738;
+  color: white;
+}
+header div,
+main {
+  width: min(1080px, 92%);
+  margin: auto;
+}
+header div,
+.line,
+button,
+a,
+h2,
+.success {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+header div,
+.line {
+  justify-content: space-between;
+}
+header div {
+  height: 64px;
+  font-size: 20px;
+}
+a {
+  color: #85ead7;
+  text-decoration: none;
+  font-size: 15px;
+}
+.heading {
+  margin: 36px 0 22px;
+}
+small {
+  font-size: 12px;
+  letter-spacing: 1.4px;
+  color: #087469;
+  font-weight: 700;
+}
+h1,
+h2 {
+  margin: 0;
+  line-height: 1.25;
+}
+h1 {
+  font-size: 36px;
+  letter-spacing: -1px;
+}
+h2 {
+  font-size: 19px;
+}
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+  border-radius: 9px;
+}
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  justify-content: center;
+  color: #086962;
+  padding: 9px;
+}
+button:hover {
+  background: #e4f7f3;
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+button svg,
+h2 svg {
+  width: 18px;
+}
+.primary,
+.upload {
+  background: #086d65;
+  color: white;
+  padding: 12px 20px;
+}
+.primary {
+  width: 100%;
+  margin-top: auto;
+}
+.primary:hover,
+.upload:hover {
+  background: #07574e;
+}
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr;
+  gap: 22px;
+}
+.card,
+dialog {
+  background: white;
+  border: 1px solid #dae3ea;
+  box-shadow: 0 5px 15px #123a5206;
+  padding: 26px;
+  border-radius: 16px;
+  min-width: 0;
+}
+.composer {
+  display: flex;
+  flex-direction: column;
+}
+.tabs,
+.pair {
+  display: flex;
+  gap: 12px;
+}
+.tabs {
+  background: #eef3f6;
+  border-radius: 12px;
+  padding: 5px;
+}
+.tabs button {
+  flex: 1;
+  color: #506277;
+}
+.tabs [aria-pressed="true"] {
+  background: white;
+  color: #086962;
+  box-shadow: 0 1px 5px #112a4020;
+}
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 12px;
+}
+input,
+textarea {
+  width: 100%;
+  display: block;
+  padding: 9px 12px;
+  background: #fcfdff;
+  border: 1px solid #cdd9e2;
+  font-weight: 400;
+  margin-top: 5px;
+}
+textarea {
+  flex: 1;
+  resize: vertical;
+  margin: 20px 0 5px;
+  font-size: 17px;
+  padding: 18px;
+}
+span,
+p,
+footer {
+  font-weight: 400;
+  font-size: 14px;
+  color: #53677a;
+}
+label span {
+  float: right;
+}
+p {
+  margin: 7px 0 20px;
+}
+.results {
+  margin: 28px 0 80px;
+}
+.empty {
+  text-align: center;
+  padding: 24px;
+  border: 1px dashed #bfced9;
+  border-radius: 16px;
+}
+.empty svg {
+  color: teal;
+  width: 32px;
+  height: 32px;
+}
+.empty p {
+  margin-bottom: 0;
+}
+article {
+  margin: 18px 0;
+  overflow-wrap: anywhere;
+}
+strong {
+  font-size: 28px;
+  color: #07695c;
+}
+progress {
+  width: 100%;
+  height: 9px;
+  accent-color: teal;
+  margin: 16px 0;
+}
+.citation {
+  padding: 14px 0;
+  border-top: 1px solid #e5ebf0;
+}
+blockquote {
+  background: #eef7f6;
+  margin: 8px 0;
+  padding: 14px;
+  white-space: pre-wrap;
+  border-radius: 8px;
+}
+blockquote svg {
+  margin-right: 9px;
+  color: #087469;
+}
+footer {
+  margin-top: 16px;
+}
+dialog {
+  width: min(480px, 94%);
+  color: inherit;
+}
+dialog::backdrop {
+  background: #0b233a99;
+}
+.file {
+  border: 1px dashed teal;
+  background: #f3fcfa;
+  padding: 15px;
+  border-radius: 10px;
+}
+.file svg {
+  vertical-align: middle;
+  margin-right: 8px;
+}
+.people {
+  max-height: 175px;
+  overflow: auto;
+}
+.people button {
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+[role="alert"],
+.success {
+  background: #ffebe8;
+  color: #922e20;
+  padding: 15px;
+  border-radius: 10px;
+}
+.success {
+  background: #ddf5ed;
+  color: #056959;
+}
+:focus-visible {
+  outline: 3px solid #3181aa;
+  outline-offset: 2px;
+}
+@media (max-width: 760px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .card {
+    padding: 17px;
+  }
+  .heading {
+    align-items: start;
+    flex-direction: column;
+    margin: 20px 0;
+  }
+  h1 {
+    font-size: 29px;
+  }
+  .tabs button {
+    font-size: 13px;
+    padding: 6px;
+  }
+  .tabs {
+    gap: 3px;
+  }
+  input,
+  textarea {
+    font-size: 16px;
+  }
+  .line {
+    flex-wrap: wrap;
+  }
+  .upload {
+    padding: 8px 14px;
+  }
+}
+dialog.names {
+  width: min(680px, 95%);
+  overflow-wrap: anywhere;
+  max-height: 93dvh;
+}
+.names blockquote {
+  max-height: 32vh;
+  overflow: auto;
+}
+.names .primary {
+  width: auto;
+}
+.names h3 {
+  margin: 4px 0;
+}

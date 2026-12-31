@@ -1,0 +1,85 @@
+{
+  "metrics": {
+    "name": {
+      "absent": 8,
+      "false_fills": 0,
+      "present": 92,
+      "correct": 92,
+      "accuracy": 1.0
+    },
+    "company": {
+      "absent": 8,
+      "false_fills": 0,
+      "present": 92,
+      "correct": 83,
+      "accuracy": 0.9022
+    },
+    "email": {
+      "absent": 9,
+      "false_fills": 0,
+      "present": 91,
+      "correct": 91,
+      "accuracy": 1.0
+    },
+    "phone": {
+      "absent": 10,
+      "false_fills": 0,
+      "present": 90,
+      "correct": 90,
+      "accuracy": 1.0
+    }
+  },
+  "skills": {
+    "tp": 260,
+    "fp": 0,
+    "fn": 40,
+    "micro_f1": 0.9286
+  },
+  "misses": [
+    [
+      50,
+      "pdf",
+      "company"
+    ],
+    [
+      51,
+      "docx",
+      "company"
+    ],
+    [
+      53,
+      "docx",
+      "company"
+    ],
+    [
+      54,
+      "pdf",
+      "company"
+    ],
+    [
+      55,
+      "docx",
+      "company"
+    ],
+    [
+      56,
+      "pdf",
+      "company"
+    ],
+    [
+      57,
+      "docx",
+      "company"
+    ],
+    [
+      58,
+      "pdf",
+      "company"
+    ],
+    [
+      59,
+      "docx",
+      "company"
+    ]
+  ]
+}

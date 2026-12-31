@@ -1,0 +1,81 @@
+{
+ "candidates": 300,
+ "jobs": [
+  {
+   "job": "Senior Python Backend Developer",
+   "P@5": 1.0,
+   "NDCG@5": 1.0,
+   "baseline_P@5": 0.8,
+   "baseline_NDCG@5": 0.742,
+   "P@10": 1.0,
+   "NDCG@10": 1.0,
+   "baseline_P@10": 0.6,
+   "baseline_NDCG@10": 0.645
+  },
+  {
+   "job": "React Frontend Developer",
+   "P@5": 1.0,
+   "NDCG@5": 0.917,
+   "baseline_P@5": 1.0,
+   "baseline_NDCG@5": 0.709,
+   "P@10": 1.0,
+   "NDCG@10": 0.821,
+   "baseline_P@10": 1.0,
+   "baseline_NDCG@10": 0.732
+  },
+  {
+   "job": "Java Backend Developer",
+   "P@5": 1.0,
+   "NDCG@5": 1.0,
+   "baseline_P@5": 1.0,
+   "baseline_NDCG@5": 0.731,
+   "P@10": 1.0,
+   "NDCG@10": 1.0,
+   "baseline_P@10": 1.0,
+   "baseline_NDCG@10": 0.789
+  },
+  {
+   "job": "DevOps Engineer",
+   "P@5": 1.0,
+   "NDCG@5": 1.0,
+   "baseline_P@5": 1.0,
+   "baseline_NDCG@5": 0.917,
+   "P@10": 1.0,
+   "NDCG@10": 0.96,
+   "baseline_P@10": 1.0,
+   "baseline_NDCG@10": 0.864
+  },
+  {
+   "job": "Data Engineer",
+   "P@5": 1.0,
+   "NDCG@5": 1.0,
+   "baseline_P@5": 1.0,
+   "baseline_NDCG@5": 0.709,
+   "P@10": 1.0,
+   "NDCG@10": 0.96,
+   "baseline_P@10": 1.0,
+   "baseline_NDCG@10": 0.769
+  },
+  {
+   "job": "QA Automation Engineer",
+   "P@5": 1.0,
+   "NDCG@5": 0.925,
+   "baseline_P@5": 1.0,
+   "baseline_NDCG@5": 0.828,
+   "P@10": 1.0,
+   "NDCG@10": 0.867,
+   "baseline_P@10": 1.0,
+   "baseline_NDCG@10": 0.81
+  }
+ ],
+ "note": "Labels come from the generator (family + experience range); relevance 3 same family in range, 2 same family out of range, 1 adjacent family, 0 other.",
+ "mean_P@5": 1.0,
+ "mean_NDCG@5": 0.974,
+ "mean_baseline_P@5": 0.967,
+ "mean_baseline_NDCG@5": 0.773,
+ "mean_P@10": 1.0,
+ "mean_NDCG@10": 0.935,
+ "mean_baseline_P@10": 0.933,
+ "mean_baseline_NDCG@10": 0.768,
+ "embedder": "hash-ngram-v1-256"
+}

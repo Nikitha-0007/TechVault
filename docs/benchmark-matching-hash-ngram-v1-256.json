@@ -1,0 +1,29 @@
+{
+  "profiles": 10000,
+  "embedder": "hash-ngram-v1-256",
+  "runs": 6,
+  "cold_first_run_s": 3.689,
+  "warm_runs_s": [
+    1.973,
+    1.984,
+    1.977,
+    2.016,
+    1.979
+  ],
+  "warm_median_s": 1.979,
+  "warm_max_s": 2.016,
+  "reproducible_top20": true,
+  "target_s": 5.0,
+  "met_target": true,
+  "top_score": 89.76,
+  "evaluated": 10000,
+  "dataset_load_s": 14.4,
+  "concurrency": "single request (no concurrent load)",
+  "hardware": {
+    "cpu": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+    "os": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.2",
+    "cores": 12
+  },
+  "date": "2026-12-31"
+}

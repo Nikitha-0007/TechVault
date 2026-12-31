@@ -1,0 +1,389 @@
+.bank main,
+.bank header div {
+  width: min(1550px, 95%);
+}
+.bank select {
+  font: inherit;
+  color: inherit;
+  background: #fff;
+  border: 1px solid #cedae3;
+  padding: 10px 12px;
+  border-radius: 9px;
+}
+.bank .tabs button {
+  padding: 8px 17px;
+}
+.bank .gridCard {
+  padding: 0;
+  overflow: hidden;
+}
+.bank .tools,
+.bank .advanced,
+.bank .counts,
+.bank .pager,
+.bank .query {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.bank .tools,
+.bank .advanced,
+.bank .counts {
+  padding: 14px 22px;
+}
+.bank .tools {
+  border-bottom: 1px solid #e4e9ef;
+}
+.bank .query {
+  flex: 1;
+  min-width: min(310px, 100%);
+  position: relative;
+}
+.bank .query svg {
+  position: absolute;
+  left: 14px;
+  width: 18px;
+  color: #647789;
+}
+.bank .query input {
+  margin: 0;
+  padding: 11px 12px 11px 42px;
+}
+.bank .advanced {
+  background: #f2f7fa;
+  align-items: end;
+}
+.bank .advanced label {
+  margin: 0;
+  flex: 1;
+  min-width: 116px;
+}
+.bank .advanced label:last-child {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  padding: 10px 0;
+  min-width: 155px;
+}
+.bank input[type="checkbox"] {
+  width: auto;
+  margin: 0;
+  accent-color: teal;
+}
+.bank .pager {
+  gap: 6px;
+  font-size: 14px;
+}
+.bank .pager select {
+  padding: 6px;
+}
+.bank button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+.bank table {
+  border-collapse: separate;
+  border-spacing: 0;
+  min-width: 100%;
+  text-align: left;
+  font-size: 14px;
+}
+.bank td,
+.bank th {
+  border-bottom: 1px solid #e3ebef;
+  padding: 12px 15px;
+  background: white;
+}
+.bank th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  white-space: nowrap;
+  background: #edf3f6;
+  color: #4a6071;
+}
+.bank th button,
+.bank td:first-child button {
+  padding: 0;
+  text-align: left;
+}
+.bank th button {
+  color: inherit;
+  font-size: 13px;
+}
+.bank td:first-child button {
+  font-size: 15px;
+  max-width: 290px;
+  overflow-wrap: anywhere;
+}
+.bank td span {
+  font-size: 13px;
+}
+.bank .scroll {
+  overflow: auto;
+  max-height: 64vh;
+}
+.gridCard td:first-child,
+.gridCard th:first-child {
+  position: sticky;
+  left: 0;
+  min-width: 245px;
+  z-index: 1;
+  border-right: 1px solid #e6edf1;
+}
+.gridCard td:last-child,
+.gridCard th:last-child {
+  position: sticky;
+  right: 0;
+  z-index: 1;
+  padding: 6px;
+  border-left: 1px solid #e6edf1;
+  text-align: center;
+}
+.gridCard th:first-child,
+.gridCard th:last-child {
+  z-index: 3;
+}
+.bank td div,
+.bank td:first-child span {
+  display: block;
+  max-width: 260px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.bank tbody tr:hover td {
+  background: #f2fcfa;
+}
+.bank .pill {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 24px;
+  white-space: nowrap;
+  background: #e1f6f0;
+  color: #076558;
+  font-weight: 600;
+}
+.bank .pending {
+  color: #865411;
+  background: #fff0d4;
+}
+.bank .gridEditor {
+  width: min(740px, 94%);
+  max-height: 94vh;
+  overflow: auto;
+}
+.bank .editorFields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 16px;
+}
+.bank .editorFields select,
+.bank .editorFields textarea {
+  width: 100%;
+  margin: 5px 0 0;
+  font-size: 14px;
+  padding: 10px;
+}
+.bank .gridEditor .actions {
+  position: sticky;
+  background: white;
+  bottom: -26px;
+  padding: 14px 0;
+  border-top: 1px solid #e4e9ef;
+}
+.bank .actions .primary {
+  width: auto;
+}
+.bank details {
+  margin: 16px 0;
+  overflow-wrap: anywhere;
+}
+.bank summary {
+  cursor: pointer;
+  padding: 12px;
+  background: #edf3f6;
+  border-radius: 8px;
+}
+.bank .catalogSearch {
+  width: min(370px, 100%);
+}
+.bank blockquote {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 700px) {
+  .bank .editorFields {
+    grid-template-columns: 1fr;
+  }
+  .bank header b {
+    display: none;
+  }
+  .bank .tools,
+  .bank .counts,
+  .bank .advanced {
+    padding: 12px;
+    gap: 6px;
+  }
+  .gridCard td:first-child,
+  .gridCard th:first-child {
+    left: auto;
+    min-width: 195px;
+  }
+  .bank td:first-child span {
+    max-width: 190px;
+  }
+  .bank .tabs button {
+    padding: 6px 10px;
+  }
+  .bank .line {
+    flex-wrap: wrap;
+  }
+}
+.bank .scroll {
+  contain: layout paint;
+  max-width: 100%;
+}
+.bank {
+  overflow-x: clip;
+}
+@media (max-width: 700px) {
+  .bank .gridCard th:last-child,
+  .bank .gridCard td:last-child {
+    right: auto;
+  }
+}
+.queueStats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin: 0 0 20px;
+}
+.queueStats button {
+  background: #fff;
+  border: 1px solid #d5e1eb;
+  text-align: left;
+  color: #51697a;
+  padding: 16px;
+  justify-content: flex-start;
+  gap: 16px;
+  font-size: 14px;
+}
+.queueStats button[aria-pressed="true"] {
+  background: #e5f7f3;
+  border-color: #269c8b;
+  color: #086962;
+}
+.queueStats button:hover {
+  border-color: #269c8b;
+}
+.queueStats svg {
+  background: #e3f4f2;
+  box-sizing: content-box;
+  padding: 11px;
+  border-radius: 12px;
+  color: #07695c;
+}
+.queueStats b {
+  display: block;
+  font-size: 24px;
+  color: #153249;
+}
+.profileIdentity,
+.coverage span {
+  background: #e8f7f2;
+  color: #0e695d;
+  padding: 12px;
+  border-radius: 10px;
+}
+.profileIdentity b,
+.profileIdentity span {
+  display: block;
+}
+.versionLine,
+.coverage,
+.searchLinks {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.versionLine {
+  padding: 12px 2px;
+  justify-content: space-between;
+  border-bottom: 1px solid #dce5eb;
+}
+.versionLine p {
+  margin: 0;
+}
+.versionLine a,
+.comparison a,
+.openProfile,
+.bank .tags {
+  color: #066e63;
+  font-weight: 600;
+}
+.searchLinks {
+  margin: -8px 0 14px;
+  gap: 22px;
+}
+.coverage {
+  margin: 0 0 14px;
+}
+.coverage span {
+  padding: 4px 10px;
+}
+.coverage .absent {
+  background: #f0f2f6;
+  color: #5c6876;
+}
+.resultMeta {
+  color: #4f6576;
+  margin: 6px 0;
+}
+.comparison {
+  margin: 12px 0;
+}
+.comparison div {
+  overflow: auto;
+}
+.comparison table {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+}
+.comparison th,
+.comparison td {
+  padding: 12px;
+  border-bottom: 1px solid #dce5eb;
+  min-width: 130px;
+}
+.comparison summary,
+.names summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #086962;
+}
+@media (max-width: 800px) {
+  .queueStats {
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+  }
+  .queueStats button {
+    padding: 9px;
+    gap: 7px;
+    font-size: 12px;
+  }
+  .queueStats svg {
+    padding: 6px;
+  }
+  .queueStats b {
+    font-size: 19px;
+  }
+  .bank .pager {
+    gap: 2px;
+  }
+  .bank .pager select {
+    font-size: 12px;
+  }
+}

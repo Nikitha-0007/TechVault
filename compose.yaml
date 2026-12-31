@@ -1,0 +1,73 @@
+x-app: &app
+  build: .
+  environment: &runtime
+    TECHVAULT_DATABASE: postgresql://tv_service:${TV_API_PASSWORD:?set a distinct 48 character hex password}@db:5432/tv
+    TECHVAULT_KEY: ${TECHVAULT_KEY:?supply Fernet key}
+    TV_SCANNER: scanner
+    TV_DATA_DIR: /app/var
+    TV_LLM_PROVIDER: ${TV_LLM_PROVIDER:-ollama}
+    TV_LLM_URL: http://ollama:11434
+    TV_LLM_MODEL: ${TV_LLM_MODEL:-qwen2.5:1.5b}
+    TV_LLM_ALLOW_REMOTE: "1"  # the model host is the private compose service below, not the internet
+    TV_EMBEDDER: ${TV_EMBEDDER:-hash}
+    TV_TRUSTED_HOSTS: ${TV_TRUSTED_HOSTS:-127.0.0.1,localhost}
+  read_only: true
+  tmpfs: [/tmp]
+  volumes: [appdata:/app/var]
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: tv
+      POSTGRES_PASSWORD: ${PG_PASSWORD}
+    volumes: [pg:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U tv"]
+      interval: 5s
+      retries: 12
+  ollama:
+    # Local model server. Pull the model once:  docker compose exec ollama ollama pull qwen2.5:1.5b
+    # Without it the platform keeps working: JD parsing and matching fall back to rules and deterministic scoring.
+    image: ollama/ollama:latest
+    volumes: [models:/root/.ollama]
+    mem_limit: 4g
+    healthcheck:
+      test: ["CMD","ollama","list"]
+      interval: 15s
+      retries: 6
+    profiles: ["ai"]
+  scanner:
+    image: clamav/clamav:stable
+    volumes: [signatures:/var/lib/clamav]
+  migrate:
+    <<: *app
+    environment:
+      TECHVAULT_DATABASE: postgresql://tv:${PG_PASSWORD:?set a hex password}@db:5432/tv
+      TV_API_PASSWORD: ${TV_API_PASSWORD}
+      TV_WORKER_PASSWORD: ${TV_WORKER_PASSWORD:?set a distinct 48 character hex password}
+    command: python deploy_roles.py
+    depends_on:
+      db: {condition: service_healthy}
+  api:
+    <<: *app
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+  worker:
+    <<: *app
+    environment:
+      <<: *runtime
+      TECHVAULT_DATABASE: postgresql://tv_processor:${TV_WORKER_PASSWORD}@db:5432/tv
+    command: python worker.py
+    mem_limit: 768m
+    pids_limit: 64
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+      scanner: {condition: service_started}
+volumes:
+  pg:
+  signatures:
+  models:
+  appdata:

@@ -1,0 +1,380 @@
+{
+  "sqlite": {
+    "total": 63,
+    "passed": 61,
+    "skipped": 2,
+    "seconds": 177.722,
+    "tests": {
+      "test_evidence.Evidence.test_read_only.test_read_only": "ok",
+      "test_evidence.Evidence.test_refusal.test_refusal": "ok",
+      "test_labels.Labels.test_consent.test_consent": "ok",
+      "test_labels.Labels.test_template.test_template": "ok",
+      "test_labels.Labels.test_zip.test_zip": "ok",
+      "test_leads.Leads.test_conflicts.test_conflicts": "ok",
+      "test_leads.Leads.test_review_copy.test_review_copy": "ok",
+      "test_main.ScannerProtocol.test_model_contract.test_model_contract": "ok",
+      "test_main.ScannerProtocol.test_smtp.test_smtp": "ok",
+      "test_main.ScannerProtocol.test_transport.test_transport": "ok",
+      "test_main.Workflow.test_attributes.test_attributes": "ok",
+      "test_main.Workflow.test_bench_intake.test_bench_intake": "ok",
+      "test_main.Workflow.test_browser_binding.test_browser_binding": "ok",
+      "test_main.Workflow.test_expiry.test_expiry": "ok",
+      "test_main.Workflow.test_gate.test_gate": "ok",
+      "test_main.Workflow.test_grounding.test_grounding": "ok",
+      "test_main.Workflow.test_invite_reset.test_invite_reset": "ok",
+      "test_main.Workflow.test_lock.test_lock": "ok",
+      "test_main.Workflow.test_migrate_rollback.test_migrate_rollback": "ok",
+      "test_main.Workflow.test_pg_policy.test_pg_policy": "skipped",
+      "test_main.Workflow.test_pg_runtime.test_pg_runtime": "skipped",
+      "test_main.Workflow.test_profile.test_profile": "ok",
+      "test_main.Workflow.test_quality.test_quality": "ok",
+      "test_main.Workflow.test_records.test_records": "ok",
+      "test_main.Workflow.test_refresh.test_refresh": "ok",
+      "test_main.Workflow.test_removal.test_removal": "ok",
+      "test_main.Workflow.test_revoke.test_revoke": "ok",
+      "test_main.Workflow.test_roles.test_roles": "ok",
+      "test_main.Workflow.test_scoped_access.test_scoped_access": "ok",
+      "test_main.Workflow.test_session_timeout.test_session_timeout": "ok",
+      "test_main.Workflow.test_signed_audit.test_signed_audit": "ok",
+      "test_main.Workflow.test_team_access.test_team_access": "ok",
+      "test_main.Workflow.test_throttle.test_throttle": "ok",
+      "test_main.Workflow.test_totp.test_totp": "ok",
+      "test_main.Workflow.test_tracker.test_tracker": "ok",
+      "test_main.Workflow.test_uploads.test_uploads": "ok",
+      "test_main.Workflow.test_workbench.test_workbench": "ok",
+      "test_main.Workflow.test_zip_limits.test_zip_limits": "ok",
+      "test_permissions.Routes.test_instruction_review.test_instruction_review": "ok",
+      "test_permissions.Routes.test_policy.test_policy": "ok",
+      "test_permissions.Routes.test_proposal_scope.test_proposal_scope": "ok",
+      "test_preserve.Preserve.test_fields.test_fields": "ok",
+      "test_preserve.Preserve.test_skip.test_skip": "ok",
+      "test_preview.Preview.test_preview_links.test_preview_links": "ok",
+      "test_preview.Preview.test_preview_scan.test_preview_scan": "ok",
+      "test_release.Match.test_soft.test_soft": "ok",
+      "test_release.Match.test_stack_match.test_stack_match": "ok",
+      "test_release.Release.test_contact_and_taxonomy.test_contact_and_taxonomy": "ok",
+      "test_release.Release.test_excel_fields.test_excel_fields": "ok",
+      "test_release.Release.test_index.test_index": "ok",
+      "test_release.Release.test_profile_audit.test_profile_audit": "ok",
+      "test_release.Release.test_upgrade.test_upgrade": "ok",
+      "test_release.Release.test_versions.test_versions": "ok",
+      "test_retention.Retention.test_lock.test_lock": "ok",
+      "test_retention.Retention.test_missing.test_missing": "ok",
+      "test_review.Review.test_companion.test_companion": "ok",
+      "test_review.Review.test_explicit_review.test_explicit_review": "ok",
+      "test_sync.Sync.test_manual.test_manual": "ok",
+      "test_sync.Sync.test_match.test_match": "ok",
+      "test_sync.Sync.test_protected.test_protected": "ok",
+      "test_sync.Sync.test_sync.test_sync": "ok",
+      "test_sync.Tables.test_table_guards.test_table_guards": "ok",
+      "test_sync.Tables.test_table_sync.test_table_sync": "ok"
+    }
+  },
+  "postgresql_run": {
+    "total": 46,
+    "passed": 46,
+    "skipped": 0,
+    "seconds": 279.297,
+    "tests": {
+      "test_main.ScannerProtocol.test_model_contract.test_model_contract": "ok",
+      "test_main.ScannerProtocol.test_smtp.test_smtp": "ok",
+      "test_main.ScannerProtocol.test_transport.test_transport": "ok",
+      "test_main.Workflow.test_attributes.test_attributes": "ok",
+      "test_main.Workflow.test_bench_intake.test_bench_intake": "ok",
+      "test_main.Workflow.test_browser_binding.test_browser_binding": "ok",
+      "test_main.Workflow.test_expiry.test_expiry": "ok",
+      "test_main.Workflow.test_gate.test_gate": "ok",
+      "test_main.Workflow.test_grounding.test_grounding": "ok",
+      "test_main.Workflow.test_invite_reset.test_invite_reset": "ok",
+      "test_main.Workflow.test_lock.test_lock": "ok",
+      "test_main.Workflow.test_migrate_rollback.test_migrate_rollback": "ok",
+      "test_main.Workflow.test_pg_policy.test_pg_policy": "ok",
+      "test_main.Workflow.test_pg_runtime.test_pg_runtime": "ok",
+      "test_main.Workflow.test_profile.test_profile": "ok",
+      "test_main.Workflow.test_quality.test_quality": "ok",
+      "test_main.Workflow.test_records.test_records": "ok",
+      "test_main.Workflow.test_refresh.test_refresh": "ok",
+      "test_main.Workflow.test_removal.test_removal": "ok",
+      "test_main.Workflow.test_revoke.test_revoke": "ok",
+      "test_main.Workflow.test_roles.test_roles": "ok",
+      "test_main.Workflow.test_scoped_access.test_scoped_access": "ok",
+      "test_main.Workflow.test_session_timeout.test_session_timeout": "ok",
+      "test_main.Workflow.test_signed_audit.test_signed_audit": "ok",
+      "test_main.Workflow.test_team_access.test_team_access": "ok",
+      "test_main.Workflow.test_throttle.test_throttle": "ok",
+      "test_main.Workflow.test_totp.test_totp": "ok",
+      "test_main.Workflow.test_tracker.test_tracker": "ok",
+      "test_main.Workflow.test_uploads.test_uploads": "ok",
+      "test_main.Workflow.test_workbench.test_workbench": "ok",
+      "test_main.Workflow.test_zip_limits.test_zip_limits": "ok",
+      "test_permissions.Routes.test_instruction_review.test_instruction_review": "ok",
+      "test_permissions.Routes.test_policy.test_policy": "ok",
+      "test_release.Match.test_soft.test_soft": "ok",
+      "test_release.Match.test_stack_match.test_stack_match": "ok",
+      "test_release.Release.test_contact_and_taxonomy.test_contact_and_taxonomy": "ok",
+      "test_release.Release.test_excel_fields.test_excel_fields": "ok",
+      "test_release.Release.test_index.test_index": "ok",
+      "test_release.Release.test_upgrade.test_upgrade": "ok",
+      "test_release.Release.test_versions.test_versions": "ok",
+      "test_retention.Retention.test_lock.test_lock": "ok",
+      "test_retention.Retention.test_missing.test_missing": "ok",
+      "test_sync.Sync.test_manual.test_manual": "ok",
+      "test_sync.Sync.test_match.test_match": "ok",
+      "test_sync.Sync.test_protected.test_protected": "ok",
+      "test_sync.Sync.test_sync.test_sync": "ok"
+    }
+  },
+  "scope": "Current recruiter interface and browser checks including button guidance, shortlist confirmation and Excel approval. Other evidence carried forward from earlier validation.",
+  "postgresql_targeted": {
+    "total": 3,
+    "passed": 3,
+    "skipped": 0,
+    "seconds": 64.557,
+    "tests": {
+      "test_main.Workflow.test_tracker.test_tracker": "ok",
+      "test_main.Workflow.test_pg_runtime.test_pg_runtime": "ok",
+      "test_main.Workflow.test_workbench.test_workbench": "ok"
+    }
+  },
+  "postgresql_only": {
+    "total": 3,
+    "passed": 3,
+    "skipped": 0,
+    "seconds": 60.355,
+    "tests": {
+      "test_main.Workflow.test_pg_policy.test_pg_policy": "ok",
+      "test_main.Workflow.test_pg_runtime.test_pg_runtime": "ok",
+      "test_main.Workflow.test_tracker.test_tracker": "ok"
+    }
+  },
+  "preview": {
+    "total": 8,
+    "passed": 8,
+    "skipped": 0,
+    "seconds": 6.474,
+    "tests": {
+      "test_preview.Preview.test_preview_links.test_preview_links": "ok",
+      "test_preview.Preview.test_preview_scan.test_preview_scan": "ok",
+      "test_sync.Sync.test_manual.test_manual": "ok",
+      "test_sync.Sync.test_match.test_match": "ok",
+      "test_sync.Sync.test_protected.test_protected": "ok",
+      "test_sync.Sync.test_sync.test_sync": "ok",
+      "test_sync.Tables.test_table_guards.test_table_guards": "ok",
+      "test_sync.Tables.test_table_sync.test_table_sync": "ok"
+    }
+  },
+  "leads": {
+    "total": 12,
+    "passed": 12,
+    "skipped": 0,
+    "seconds": 18.964,
+    "tests": {
+      "test_leads.Leads.test_conflicts.test_conflicts": "ok",
+      "test_leads.Leads.test_review_copy.test_review_copy": "ok",
+      "test_preview.Preview.test_preview_links.test_preview_links": "ok",
+      "test_preview.Preview.test_preview_scan.test_preview_scan": "ok",
+      "test_sync.Sync.test_manual.test_manual": "ok",
+      "test_sync.Sync.test_match.test_match": "ok",
+      "test_sync.Sync.test_protected.test_protected": "ok",
+      "test_sync.Sync.test_sync.test_sync": "ok",
+      "test_sync.Tables.test_table_guards.test_table_guards": "ok",
+      "test_sync.Tables.test_table_sync.test_table_sync": "ok",
+      "test_main.Workflow.test_tracker.test_tracker": "ok",
+      "test_release.Release.test_excel_fields.test_excel_fields": "ok"
+    }
+  },
+  "matches": {
+    "parsed": 4,
+    "name_conflict": 2,
+    "occupied_or_protected": 2
+  },
+  "laptop_audit": {
+    "total": 5,
+    "passed": 5,
+    "skipped": 0,
+    "seconds": 1.373,
+    "tests": {
+      "test_laptop_audit.LaptopAudit.test_chain_gap.test_chain_gap": "ok",
+      "test_laptop_audit.LaptopAudit.test_lost_file.test_lost_file": "ok",
+      "test_laptop_audit.LaptopAudit.test_lost_tail.test_lost_tail": "ok",
+      "test_laptop_audit.LaptopAudit.test_previous_marker_recovery.test_previous_marker_recovery": "ok",
+      "test_laptop_audit.LaptopAudit.test_repeat_and_live_deletion.test_repeat_and_live_deletion": "ok"
+    }
+  },
+  "local_regressions": {
+    "total": 14,
+    "passed": 14,
+    "skipped": 0,
+    "seconds": 11.65,
+    "tests": {
+      "test_laptop_audit.LaptopAudit.test_chain_gap.test_chain_gap": "ok",
+      "test_laptop_audit.LaptopAudit.test_lost_file.test_lost_file": "ok",
+      "test_laptop_audit.LaptopAudit.test_lost_tail.test_lost_tail": "ok",
+      "test_laptop_audit.LaptopAudit.test_periodic_worker.test_periodic_worker": "ok",
+      "test_laptop_audit.LaptopAudit.test_previous_marker_recovery.test_previous_marker_recovery": "ok",
+      "test_laptop_audit.LaptopAudit.test_read_only.test_read_only": "ok",
+      "test_laptop_audit.LaptopAudit.test_repeat_and_live_deletion.test_repeat_and_live_deletion": "ok",
+      "test_agreement.Agreement.test_cross_check.test_cross_check": "ok",
+      "test_labels.Labels.test_consent.test_consent": "ok",
+      "test_labels.Labels.test_template.test_template": "ok",
+      "test_labels.Labels.test_zip.test_zip": "ok",
+      "test_retention.Retention.test_lock.test_lock": "ok",
+      "test_retention.Retention.test_missing.test_missing": "ok",
+      "test_main.Workflow.test_signed_audit.test_signed_audit": "ok"
+    }
+  },
+  "contact_agreement": {
+    "parsed": 4,
+    "matches": {
+      "email": {
+        "unique": 4,
+        "name_different": 2,
+        "phone_different": 1,
+        "possible_phone_prefix": 1,
+        "name_same": 2,
+        "phone_same": 3
+      },
+      "phone": {
+        "unmatched": 1,
+        "unique": 3,
+        "name_same": 2,
+        "email_same": 3,
+        "name_different": 1
+      }
+    },
+    "independent_labels": false
+  },
+  "release_checks": {
+    "total": 8,
+    "passed": 8,
+    "skipped": 0,
+    "seconds": 16.3,
+    "tests": {
+      "test_labels.Labels.test_consent.test_consent": "ok",
+      "test_labels.Labels.test_template.test_template": "ok",
+      "test_labels.Labels.test_zip.test_zip": "ok",
+      "test_evidence.Evidence.test_read_only.test_read_only": "ok",
+      "test_evidence.Evidence.test_refusal.test_refusal": "ok",
+      "test_retention.Retention.test_lock.test_lock": "ok",
+      "test_retention.Retention.test_missing.test_missing": "ok",
+      "test_main.Workflow.test_signed_audit.test_signed_audit": "ok"
+    }
+  },
+  "lead_sync_suite": {
+    "total": 10,
+    "passed": 10,
+    "skipped": 0,
+    "seconds": 23.435,
+    "tests": {
+      "test_review.Review.test_companion.test_companion": "ok",
+      "test_review.Review.test_explicit_review.test_explicit_review": "ok",
+      "test_sync.Sync.test_manual.test_manual": "ok",
+      "test_sync.Sync.test_match.test_match": "ok",
+      "test_sync.Sync.test_protected.test_protected": "ok",
+      "test_sync.Sync.test_sync.test_sync": "ok",
+      "test_sync.Tables.test_table_guards.test_table_guards": "ok",
+      "test_sync.Tables.test_table_sync.test_table_sync": "ok",
+      "test_main.Workflow.test_tracker.test_tracker": "ok",
+      "test_release.Release.test_excel_fields.test_excel_fields": "ok"
+    }
+  },
+  "receipt_suite": {
+    "total": 2,
+    "passed": 2,
+    "skipped": 0,
+    "seconds": 6.374,
+    "tests": {
+      "test_retention.Retention.test_lock.test_lock": "ok",
+      "test_retention.Retention.test_missing.test_missing": "ok"
+    }
+  },
+  "interface_tests": {
+    "total": 17,
+    "passed": 17,
+    "skipped": 0,
+    "seconds": 70.617,
+    "tests": {
+      "test_main.Workflow.test_gate.test_gate": "ok",
+      "test_main.Workflow.test_workbench.test_workbench": "ok",
+      "test_main.Workflow.test_tracker.test_tracker": "ok",
+      "test_permissions.Routes.test_instruction_review.test_instruction_review": "ok",
+      "test_permissions.Routes.test_policy.test_policy": "ok",
+      "test_permissions.Routes.test_proposal_scope.test_proposal_scope": "ok",
+      "test_preserve.Preserve.test_fields.test_fields": "ok",
+      "test_preserve.Preserve.test_skip.test_skip": "ok",
+      "test_review.Review.test_companion.test_companion": "ok",
+      "test_review.Review.test_explicit_review.test_explicit_review": "ok",
+      "test_laptop_audit.LaptopAudit.test_chain_gap.test_chain_gap": "ok",
+      "test_laptop_audit.LaptopAudit.test_lost_file.test_lost_file": "ok",
+      "test_laptop_audit.LaptopAudit.test_lost_tail.test_lost_tail": "ok",
+      "test_laptop_audit.LaptopAudit.test_periodic_worker.test_periodic_worker": "ok",
+      "test_laptop_audit.LaptopAudit.test_previous_marker_recovery.test_previous_marker_recovery": "ok",
+      "test_laptop_audit.LaptopAudit.test_read_only.test_read_only": "ok",
+      "test_laptop_audit.LaptopAudit.test_repeat_and_live_deletion.test_repeat_and_live_deletion": "ok"
+    }
+  },
+  "clean_install": [
+    "Laptop smoke passed",
+    "Fresh offline Windows install and disposable account smoke passed"
+  ],
+  "local_review": [
+    "Loopback reviewer login, ZIP upload and Defender worker passed",
+    "Anonymous access, wrong code, invalid or repeated approval and post-logout download denial passed",
+    "Recruiter approval, search, profile, Excel sync, downloads and logout passed"
+  ],
+  "dashboard": [
+    "Dashboard, queue filters, stage search, quick search and seven mobile screens passed"
+  ],
+  "leads_browser": [
+    "Synthetic ZIP processing and test approval passed",
+    "Edge original and mobile verification passed",
+    "Edge explicit skills merge and repeat verification passed",
+    "Edge Leads preview, approval, backup and single-cell copy verification passed"
+  ],
+  "occupied_fields": [
+    "Five reviewed fields and repeat passed"
+  ],
+  "details": [
+    "Controlled contact, education, link, merge and reviewed update checks passed",
+    "Supplied ZIP to companion, metadata refresh and repeat passed"
+  ],
+  "field_trial": [
+    "All eligible non-mobile blanks and repeat check passed"
+  ],
+  "mobile_trial": [
+    "Real layout passed"
+  ],
+  "actual_zip": [
+    "Scanned ZIP to tracker preview and repeat passed"
+  ],
+  "laptop": [
+    "Laptop smoke passed"
+  ],
+  "excel": [
+    "Desktop Excel passed synthetic table expansion, filtering, formula recalculation and manual value checks"
+  ],
+  "clamd": [
+    "Live clamd accepted clean document and rejected QA marker before parsing",
+    "Scanner unavailable failed closed"
+  ],
+  "browser": [
+    "Selected candidate details export passed",
+    "Edge companion score refresh and selected-row isolation passed",
+    "Browser sign-in, create, queue and logout passed"
+  ],
+  "documents": [
+    "txt passed",
+    "pdf passed",
+    "docx passed",
+    "doc passed",
+    "xls passed",
+    "xlsx passed"
+  ],
+  "pipeline": [
+    "Passed ZIP, review, search invalidation, workbook preview, commit, original and updated copy"
+  ],
+  "tls_recovery": [
+    "HTTPS, secure cookies, STARTTLS OTP, recovery, revocation passed",
+    "SQLite encrypted backup restore passed"
+  ]
+}

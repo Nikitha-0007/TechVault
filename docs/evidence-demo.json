@@ -1,0 +1,55 @@
+{
+  "synthetic": true,
+  "release_signoff": false,
+  "tracker": {
+    "mapped_fields": [
+      "email",
+      "name",
+      "score"
+    ],
+    "import_counts": {
+      "create": 1
+    },
+    "sync_counts": {
+      "unchanged": 1,
+      "append": 1
+    },
+    "repeat_counts": {
+      "unchanged": 2
+    },
+    "roundtrip": true
+  },
+  "resumes": {
+    "samples": 1,
+    "fields": {
+      "name": {
+        "present": 1,
+        "correct": 1,
+        "accuracy": 1.0
+      },
+      "company": {
+        "present": 1,
+        "correct": 1,
+        "accuracy": 1.0
+      },
+      "email": {
+        "present": 1,
+        "correct": 1,
+        "accuracy": 1.0
+      },
+      "phone": {
+        "present": 1,
+        "correct": 1,
+        "accuracy": 1.0
+      }
+    },
+    "skills": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "micro_f1": 1.0
+    },
+    "thresholds_met": true,
+    "at_least_100": false
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "candidates": {
+    "p95_ms": 36.6,
+    "median_ms": 30.810000000000002,
+    "warmup_ms": 38.87
+  },
+  "discover": {
+    "p95_ms": 34.56,
+    "median_ms": 31.18,
+    "warmup_ms": 178.07
+  }
+}

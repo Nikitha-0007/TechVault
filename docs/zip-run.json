@@ -1,0 +1,10 @@
+{
+  "seconds": 96.14,
+  "counts": {
+    "expanded": 1,
+    "review": 100
+  },
+  "workers": 3,
+  "engine": "Windows Defender",
+  "format": "100 synthetic TXT in one ZIP, local SQLite"
+}

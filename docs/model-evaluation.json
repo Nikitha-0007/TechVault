@@ -1,0 +1,161 @@
+{
+  "fit": {
+    "documents": {
+      "dev": 296,
+      "train": 1935,
+      "test": 557,
+      "excluded": 13
+    },
+    "fields": {
+      "name": {
+        "training_profiles": 592,
+        "rows": 13335,
+        "threshold": 0.8472978603872034,
+        "dev": {
+          "before": 230,
+          "after": 241,
+          "references": 90,
+          "prior_match": 65,
+          "new_match": 70,
+          "labeled_additions": 5,
+          "matched_additions": 5
+        },
+        "held_out": {
+          "before": 424,
+          "after": 447,
+          "references": 174,
+          "prior_match": 129,
+          "new_match": 138,
+          "labeled_additions": 9,
+          "matched_additions": 9
+        },
+        "all_unflagged": {
+          "before": 2119,
+          "after": 2226,
+          "references": 880,
+          "prior_match": 657,
+          "new_match": 717,
+          "labeled_additions": 60,
+          "matched_additions": 60
+        }
+      },
+      "company": {
+        "training_profiles": 733,
+        "rows": 18344,
+        "threshold": 0.8472978603872034,
+        "dev": {
+          "before": 165,
+          "after": 189,
+          "references": 138,
+          "prior_match": 19,
+          "new_match": 39,
+          "labeled_additions": 22,
+          "matched_additions": 20
+        },
+        "held_out": {
+          "before": 268,
+          "after": 313,
+          "references": 221,
+          "prior_match": 27,
+          "new_match": 59,
+          "labeled_additions": 35,
+          "matched_additions": 32
+        },
+        "all_unflagged": {
+          "before": 1460,
+          "after": 1658,
+          "references": 1194,
+          "prior_match": 152,
+          "new_match": 301,
+          "labeled_additions": 166,
+          "matched_additions": 149
+        }
+      },
+      "title": {
+        "training_profiles": 1523,
+        "rows": 37155,
+        "threshold": 1.0986122886681098,
+        "dev": {
+          "before": 29,
+          "after": 72,
+          "references": 245,
+          "prior_match": 8,
+          "new_match": 46,
+          "labeled_additions": 42,
+          "matched_additions": 38
+        },
+        "held_out": {
+          "before": 37,
+          "after": 94,
+          "references": 430,
+          "prior_match": 13,
+          "new_match": 63,
+          "labeled_additions": 55,
+          "matched_additions": 50
+        },
+        "all_unflagged": {
+          "before": 258,
+          "after": 629,
+          "references": 2280,
+          "prior_match": 87,
+          "new_match": 409,
+          "labeled_additions": 362,
+          "matched_additions": 322
+        }
+      }
+    }
+  },
+  "final_replay": {
+    "all": {
+      "name": {
+        "before": 2122,
+        "after": 2229,
+        "changed": 107
+      },
+      "company": {
+        "before": 1463,
+        "after": 1653,
+        "changed": 210
+      },
+      "title": {
+        "before": 259,
+        "after": 1069,
+        "changed": 810
+      }
+    },
+    "held_out": {
+      "name": {
+        "before": 424,
+        "after": 447,
+        "changed": 23,
+        "reference": 174,
+        "match_before": 129,
+        "match_after": 138,
+        "changed_labeled": 9,
+        "changed_correct": 9
+      },
+      "company": {
+        "before": 268,
+        "after": 311,
+        "changed": 48,
+        "reference": 221,
+        "match_before": 27,
+        "match_after": 59,
+        "changed_labeled": 36,
+        "changed_correct": 32
+      },
+      "title": {
+        "before": 37,
+        "after": 183,
+        "changed": 146,
+        "reference": 430,
+        "match_before": 13,
+        "match_after": 120,
+        "changed_labeled": 143,
+        "changed_correct": 107
+      }
+    }
+  },
+  "weights_sha256": "3205ddb8db96ca74d5148cd796fe39971881dbdc7752d619712b0cc21b3d1243",
+  "notes": "The initial fit comparison excludes the later headline rule. Use final_replay for the integrated logic. Automatically generated labels are not independent truth."
+}

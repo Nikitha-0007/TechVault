@@ -1,0 +1,2 @@
+CREATE TABLE candidate_controls(candidate TEXT PRIMARY KEY REFERENCES candidates(id), org TEXT NOT NULL, bench INTEGER NOT NULL DEFAULT 0, blocked INTEGER NOT NULL DEFAULT 0, revision INTEGER NOT NULL);
+CREATE TABLE application_stages(org TEXT NOT NULL,candidate TEXT REFERENCES candidates(id),job_key TEXT NOT NULL,job BLOB NOT NULL,stage TEXT NOT NULL,actor TEXT REFERENCES users(id),changed INTEGER NOT NULL,PRIMARY KEY(org,candidate,job_key));

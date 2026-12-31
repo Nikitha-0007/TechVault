@@ -1,0 +1,7 @@
+{
+  "synthetic": true,
+  "profiles": 100,
+  "overlapping": 44,
+  "exact_months": 100,
+  "failures": []
+}

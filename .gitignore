@@ -1,0 +1,11 @@
+*.db*
+__pycache__/
+.venv/
+.env
+.deps/
+.local/
+node_modules/
+.extras/
+*.zip
+var/
+*.xlsx.bak

@@ -1,0 +1,4 @@
+# Optional accelerators. TechVault runs without them (hash embedder, pure-Python scoring, no OCR).
+numpy>=1.26         # faster ranking of very large candidate sets
+onnxruntime>=1.18   # MiniLM semantic embeddings (also needs the model files, see MODEL_CONFIGURATION.md)
+# OCR needs the Tesseract binary (apt-get install tesseract-ocr / UCB Mannheim installer on Windows), not a pip package.

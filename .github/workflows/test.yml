@@ -1,0 +1,30 @@
+name: Local workflow checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: python -m pip install -r requirements-test.txt
+      - run: node --check app.js
+      - run: python check_acceptance.py
+      - run: python -m unittest -v
+      - run: python -m pip install ruff==0.17.8
+      - run: python -m ruff check --isolated --select F,I *.py
+      - name: Test PostgreSQL 16
+        run: |
+          export TV_API_PASSWORD=$(openssl rand -hex 24)
+          export TV_WORKER_PASSWORD=$(openssl rand -hex 24)
+          export PG_PASSWORD=$(openssl rand -hex 24)
+          export TECHVAULT_KEY=$(python -c 'from cryptography.fernet import Fernet; print(Fernet.generate_key().decode())')
+          docker compose config --quiet
+          docker compose up --wait db
+          docker compose run --rm --no-deps -e TV_TEST_PG="postgresql://tv:$PG_PASSWORD@db:5432/tv" api python -m unittest -v

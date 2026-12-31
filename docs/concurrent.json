@@ -1,0 +1,15 @@
+{
+  "sessions": 50,
+  "organizations": 2,
+  "records": 50000,
+  "results": {
+    "cold": {
+      "p95_ms": 420.07,
+      "max_ms": 438.2
+    },
+    "warm": {
+      "p95_ms": 404.47,
+      "max_ms": 420.76
+    }
+  }
+}

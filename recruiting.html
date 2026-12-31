@@ -1,0 +1,16 @@
+<nav id=nav><a href="#overview">Overview</a><a href="#discover">Discovery</a><a href="#search">Bank</a><a href="#uploads" id=intakeLink>Intake</a><a href="#operations" id=opsLink>Operations</a></nav>
+<section id=overview><small>RECRUITER OVERVIEW</small><div id=metrics class=tiles></div><p id=alerts role=status></p><button id=reloadDesk>Refresh overview</button></section>
+<section id=discover><small>TALENT DISCOVERY</small>
+<form id=advanced><label>Boolean query<input name=query placeholder='("Java" AND "Spring Boot") AND (AWS OR Azure) NOT Intern'></label>
+<div class=tiles><label>Sort<select name=order><option value=created>Newest</option><option value=name>Name</option><option value=score>ATS quality</option></select></label><label>Minimum quality<input name=minimum type=number min=0 max=100 value=0></label></div>
+<details><summary>Advanced filters</summary><div class=tiles id=filters></div></details>
+<button>Find candidates</button></form>
+<div id=actions></div><div id=saved></div><p id=facets></p><ul id=matches></ul><div id=paging></div>
+<div id=compare class=scroll></div></section>
+<section id=operations hidden><small>RECRUITMENT OPERATIONS</small>
+<details><summary>Job requirements</summary><form id=jobForm><label>Job title<input name=title required maxlength=120></label><button>Open job</button></form><div id=jobList></div></details>
+<details><summary>Duplicate review</summary><p>Grouping keeps both original profiles and histories. Choose which profile appears in searches.</p><button id=reviewPairs>Review possible duplicates</button><div id=pairs></div></details>
+<details><summary>Excel tracker</summary><p>Import a reviewed selection or create a synchronized copy. Your uploaded file stays unchanged. XLS files support import only.</p>
+<form id=workbook><input aria-label="Tracker workbook" name=file type=file accept=".xlsx,.xls" required><label><input type=checkbox name=preserve> Preserve Leads format</label><button>Scan and inspect</button></form>
+<div id=mapping></div><div id=approval></div><button id=versions>Workbook history</button><div id=files></div></details>
+</section>

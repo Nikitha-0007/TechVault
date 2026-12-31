@@ -1,0 +1,46 @@
+{
+ "resumes": 60,
+ "formats": [
+  "txt",
+  "docx",
+  "rtf"
+ ],
+ "layouts": 3,
+ "extractor": "rules + logistic-v1 + layout-v2 (no LLM)",
+ "field_accuracy": {
+  "name": 0.9,
+  "email": 1.0,
+  "phone": 1.0,
+  "title": 0.9,
+  "graduation_year": 0.667
+ },
+ "skills": {
+  "precision": 0.978,
+  "recall": 1.0,
+  "f1": 0.989
+ },
+ "by_layout": {
+  "layout0": {
+   "name": 1.0,
+   "email": 1.0,
+   "phone": 1.0,
+   "title": 1.0,
+   "graduation_year": 1.0
+  },
+  "layout1": {
+   "name": 1.0,
+   "email": 1.0,
+   "phone": 1.0,
+   "title": 1.0,
+   "graduation_year": 0.0
+  },
+  "layout2": {
+   "name": 0.7,
+   "email": 1.0,
+   "phone": 1.0,
+   "title": 0.7,
+   "graduation_year": 1.0
+  }
+ },
+ "caveat": "Synthetic, generator-labelled data; not an estimate of accuracy on real r\u00e9sum\u00e9s."
+}

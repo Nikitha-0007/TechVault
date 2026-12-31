@@ -1,0 +1,368 @@
+{
+  "samples": 100,
+  "synthetic": true,
+  "model": "682953992134e3c1d0199f86fbe2f204de3eb138e12bf0b9f81732b24b5e4a9b",
+  "rules": {
+    "metrics": {
+      "name": {
+        "present": 100,
+        "correct": 60,
+        "accuracy": 0.6
+      },
+      "company": {
+        "present": 100,
+        "correct": 80,
+        "accuracy": 0.8
+      },
+      "email": {
+        "present": 100,
+        "correct": 100,
+        "accuracy": 1.0
+      },
+      "phone": {
+        "present": 100,
+        "correct": 100,
+        "accuracy": 1.0
+      }
+    },
+    "skills": {
+      "tp": 300,
+      "fp": 0,
+      "fn": 0,
+      "micro_f1": 1.0
+    },
+    "misses": [
+      [
+        0,
+        0,
+        "name"
+      ],
+      [
+        3,
+        3,
+        "name"
+      ],
+      [
+        5,
+        0,
+        "name"
+      ],
+      [
+        5,
+        0,
+        "company"
+      ],
+      [
+        6,
+        1,
+        "company"
+      ],
+      [
+        7,
+        2,
+        "company"
+      ],
+      [
+        8,
+        3,
+        "name"
+      ],
+      [
+        8,
+        3,
+        "company"
+      ],
+      [
+        9,
+        4,
+        "company"
+      ],
+      [
+        10,
+        0,
+        "name"
+      ],
+      [
+        13,
+        3,
+        "name"
+      ],
+      [
+        15,
+        0,
+        "name"
+      ],
+      [
+        18,
+        3,
+        "name"
+      ],
+      [
+        20,
+        0,
+        "name"
+      ],
+      [
+        23,
+        3,
+        "name"
+      ],
+      [
+        25,
+        0,
+        "name"
+      ],
+      [
+        28,
+        3,
+        "name"
+      ],
+      [
+        30,
+        0,
+        "name"
+      ],
+      [
+        30,
+        0,
+        "company"
+      ],
+      [
+        31,
+        1,
+        "company"
+      ],
+      [
+        32,
+        2,
+        "company"
+      ],
+      [
+        33,
+        3,
+        "name"
+      ],
+      [
+        33,
+        3,
+        "company"
+      ],
+      [
+        34,
+        4,
+        "company"
+      ],
+      [
+        35,
+        0,
+        "name"
+      ],
+      [
+        38,
+        3,
+        "name"
+      ],
+      [
+        40,
+        0,
+        "name"
+      ],
+      [
+        43,
+        3,
+        "name"
+      ],
+      [
+        45,
+        0,
+        "name"
+      ],
+      [
+        48,
+        3,
+        "name"
+      ],
+      [
+        50,
+        0,
+        "name"
+      ],
+      [
+        53,
+        3,
+        "name"
+      ],
+      [
+        55,
+        0,
+        "name"
+      ],
+      [
+        55,
+        0,
+        "company"
+      ],
+      [
+        56,
+        1,
+        "company"
+      ],
+      [
+        57,
+        2,
+        "company"
+      ],
+      [
+        58,
+        3,
+        "name"
+      ],
+      [
+        58,
+        3,
+        "company"
+      ],
+      [
+        59,
+        4,
+        "company"
+      ],
+      [
+        60,
+        0,
+        "name"
+      ],
+      [
+        63,
+        3,
+        "name"
+      ],
+      [
+        65,
+        0,
+        "name"
+      ],
+      [
+        68,
+        3,
+        "name"
+      ],
+      [
+        70,
+        0,
+        "name"
+      ],
+      [
+        73,
+        3,
+        "name"
+      ],
+      [
+        75,
+        0,
+        "name"
+      ],
+      [
+        78,
+        3,
+        "name"
+      ],
+      [
+        80,
+        0,
+        "name"
+      ],
+      [
+        80,
+        0,
+        "company"
+      ],
+      [
+        81,
+        1,
+        "company"
+      ],
+      [
+        82,
+        2,
+        "company"
+      ],
+      [
+        83,
+        3,
+        "name"
+      ],
+      [
+        83,
+        3,
+        "company"
+      ],
+      [
+        84,
+        4,
+        "company"
+      ],
+      [
+        85,
+        0,
+        "name"
+      ],
+      [
+        88,
+        3,
+        "name"
+      ],
+      [
+        90,
+        0,
+        "name"
+      ],
+      [
+        93,
+        3,
+        "name"
+      ],
+      [
+        95,
+        0,
+        "name"
+      ],
+      [
+        98,
+        3,
+        "name"
+      ]
+    ]
+  },
+  "hybrid": {
+    "metrics": {
+      "name": {
+        "present": 100,
+        "correct": 100,
+        "accuracy": 1.0
+      },
+      "company": {
+        "present": 100,
+        "correct": 100,
+        "accuracy": 1.0
+      },
+      "email": {
+        "present": 100,
+        "correct": 100,
+        "accuracy": 1.0
+      },
+      "phone": {
+        "present": 100,
+        "correct": 100,
+        "accuracy": 1.0
+      }
+    },
+    "skills": {
+      "tp": 300,
+      "fp": 0,
+      "fn": 0,
+      "micro_f1": 1.0
+    },
+    "misses": []
+  }
+}

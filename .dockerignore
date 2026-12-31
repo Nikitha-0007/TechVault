@@ -1,0 +1,10 @@
+*
+!*.py
+!*.sql
+!*.html
+!app.js
+!ats.js
+!requirements.txt
+!extractor.json
+
+!theme.css

@@ -1,0 +1,32 @@
+{
+  "txt": {
+    "version": 1,
+    "original_equal": true,
+    "preview_text": true
+  },
+  "pdf": {
+    "version": 2,
+    "original_equal": true,
+    "preview_text": true
+  },
+  "docx": {
+    "version": 3,
+    "original_equal": true,
+    "preview_text": true
+  },
+  "doc": {
+    "version": 4,
+    "original_equal": true,
+    "preview_text": true
+  },
+  "xls": {
+    "version": 5,
+    "original_equal": true,
+    "preview_text": true
+  },
+  "xlsx": {
+    "version": 6,
+    "original_equal": true,
+    "preview_text": true
+  }
+}
